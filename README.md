@@ -44,6 +44,7 @@ I leverage **Azure, Tenable, Defender, PowerShell, Python, and Bash** to automat
   - **[PowerShell Suspicious Web Request](https://github.com/chiprojects/Incident-Response---PowerShell-Suspicious-Web-Request)**
   - **[Potential Impossible Travel](https://github.com/chiprojects/Incident-Response---Potential-Impossible-Travel)**
 
+- <b>Digital Forensics</b>
 
 <h2>🧐Misc:</h2>
 
