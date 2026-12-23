@@ -45,7 +45,7 @@ I leverage **Azure, Tenable, Defender, PowerShell, Python, and Bash** to automat
   - **[Potential Impossible Travel](https://github.com/chiprojects/Incident-Response---Potential-Impossible-Travel)**
 
 - <b>Digital Forensics</b>
- - **[USB Digital Forensic Investigation and Timeline Reconstruction](https://github.com/chiprojects/)**
+    - **[USB Digital Forensic Investigation and Timeline Reconstruction](https://github.com/chiprojects/)**
 
 <h2>🧐Misc:</h2>
 
